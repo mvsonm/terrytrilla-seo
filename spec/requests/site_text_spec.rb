@@ -22,7 +22,7 @@ RSpec.describe TerrytrillaSeo::SiteText do
     # Без этого ядро молча отдаёт значение по умолчанию вместо перевода.
     SiteSetting.content_localization_enabled = true
     SiteSetting.content_localization_supported_locales = "ja|ru|de"
-    SiteSetting.allow_user_locale = true
+    SiteSetting.allowed_user_locales = "all"
     SiteSetting.set_locale_from_accept_language_header = true
     SiteSetting.title = "TerryTrilla Community"
     SiteSetting.site_description = "Harmony, scales and chords"

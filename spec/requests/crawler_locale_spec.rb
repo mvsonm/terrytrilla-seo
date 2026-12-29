@@ -11,7 +11,7 @@ RSpec.describe TerrytrillaSeo::CrawlerLocale do
 
   before do
     SiteSetting.default_locale = "en"
-    SiteSetting.allow_user_locale = true
+    SiteSetting.allowed_user_locales = "all"
     SiteSetting.set_locale_from_accept_language_header = true
     SiteSetting.set_locale_from_param = true
     SiteSetting.terrytrilla_seo_enabled = true

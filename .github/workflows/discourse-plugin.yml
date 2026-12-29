@@ -10,6 +10,6 @@ jobs:
   ci:
     uses: discourse/.github/.github/workflows/discourse-plugin.yml@v1
     with:
-      # Pinned to the core commit running on terrytrilla.club (2026.11.0-latest.2 + 48, rebuild 20.11.2026).
+      # Pinned to the core commit running on terrytrilla.club (2026.12.0, release/2026.12, rebuild 29.12.2026).
       # Bump together with the forum upgrade, never ahead of it.
-      core_ref: a9a81ced2826bfadf3a3d93fcc3c05522554a5fc
+      core_ref: 9a5c5bede5044015bca7066950367d5f11a100b9
