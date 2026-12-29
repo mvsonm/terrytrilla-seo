@@ -39,7 +39,7 @@ RSpec.describe "B19 · заголовки ссылок на языке чита�
     SiteSetting.terrytrilla_seo_enabled = true
     SiteSetting.content_localization_enabled = true
     SiteSetting.content_localization_supported_locales = "ja|ru"
-    SiteSetting.allow_user_locale = true
+    SiteSetting.allowed_user_locales = "all"
     SiteSetting.set_locale_from_accept_language_header = true
     # ⚠️ Краулеру язык задаёт `?tl=`, а не `Accept-Language`: так устроен наш
     # `crawler_locale.rb`, и без этой настройки бот всегда получал бы язык по

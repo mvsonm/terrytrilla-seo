@@ -17,7 +17,7 @@ RSpec.describe TerrytrillaSeo::HomePage do
     SiteSetting.set_locale_from_param = true
     SiteSetting.content_localization_crawler_param = true
     SiteSetting.content_localization_supported_locales = "en|ja"
-    SiteSetting.allow_user_locale = true
+    SiteSetting.allowed_user_locales = "all"
     # ⚠️ In a fresh test install "/" is the installer page, not the home page.
     SiteSetting.has_login_hint = false
     SiteSetting.top_menu = "categories|latest"

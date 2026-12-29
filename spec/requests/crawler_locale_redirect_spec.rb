@@ -12,7 +12,7 @@ RSpec.describe TerrytrillaSeo::CrawlerLocaleRedirect do
 
   before do
     SiteSetting.default_locale = "en"
-    SiteSetting.allow_user_locale = true
+    SiteSetting.allowed_user_locales = "all"
     SiteSetting.content_localization_enabled = true
     SiteSetting.set_locale_from_param = true
     SiteSetting.content_localization_crawler_param = true
